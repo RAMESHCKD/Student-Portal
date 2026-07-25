@@ -1,2 +1,4 @@
-# Student-Portal-
-Academic Management System 
+# Student-Portal
+
+Academic Management System
+
